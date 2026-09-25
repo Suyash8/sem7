@@ -11,8 +11,12 @@ Repository containing lab assignments, practical experiments, and projects for S
 │   ├── lab2.py       # Sentiment analysis with negation and catalyst lookback
 │   ├── lab3.py       # Paragraph-level sentiment analysis
 │   ├── lab4.py       # Text preprocessing and sentiment scoring with NLTK
+│   ├── lab5.py       # Vocabulary creation, document vector & sentence-term matrix
+│   ├── lab6.py       # Top-down parsing and tree structure generation using CFG
 │   ├── 1.py          # Rule-based product comment sentiment classification
-│   └── 4.py          # Paragraph preprocessing and lexicon-based analysis
+│   ├── 4.py          # Paragraph preprocessing and lexicon-based analysis
+│   ├── 5.py          # Vector space modeling CLI entrypoint (wrapper for lab5.py)
+│   └── 6.py          # Top-down parsing CLI entrypoint (wrapper for lab6.py)
 ├── softengg/         # Software Engineering models & UML diagrams
 │   ├── emp_uml.xmi   # Employee management system UML model (XMI)
 │   └── lab1.xmi      # Software engineering lab practical 1 UML model
