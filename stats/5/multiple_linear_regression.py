@@ -16,7 +16,7 @@ print(f"Total Features: {housing.shape[1]}")
 print(f"Missing Values: {housing.isnull().sum().sum()}\n")
 
 # 1. Data Normalization
-numerical_features = ['area', 'bedrooms', 'bathrooms', 'stories', 'parking']
+numerical_features = ['price', 'area', 'bedrooms', 'bathrooms', 'stories', 'parking']
 
 print("--- 1. DATA NORMALIZATION ---")
 stats_before = housing[numerical_features].describe().T[['min', 'mean', 'std', 'max']]
@@ -32,7 +32,7 @@ print("\nAfter Min-Max Normalization [0, 1]:")
 print(stats_after.round(2))
 
 # Normalization comparison plot
-fig, axes = plt.subplots(len(numerical_features), 2, figsize=(11, 12))
+fig, axes = plt.subplots(len(numerical_features), 2, figsize=(11, 14))
 for idx, col in enumerate(numerical_features):
     sns.histplot(housing[col], kde=True, ax=axes[idx, 0], color='royalblue')
     axes[idx, 0].set_title(f'{col} (Raw)')
@@ -86,40 +86,41 @@ y_pred = model.predict(X_test)
 r2 = r2_score(y_test, y_pred)
 rmse = np.sqrt(mean_squared_error(y_test, y_pred))
 
-# Normalized RMSE (relative to price span)
-price_min, price_max = y.min(), y.max()
-rmse_normalized = rmse / (price_max - price_min)
+# Inverse transform for original scale reference
+price_min = housing['price'].min()
+price_max = housing['price'].max()
+rmse_original = rmse * (price_max - price_min)
 
 print("--- MODEL REPORT ---")
-print(f"Intercept (Base Price) : INR {model.intercept_:,.2f}")
+print(f"Intercept (Base Price) : {model.intercept_:.4f}")
 print(f"R-squared (R2 Score)   : {r2:.4f} ({r2 * 100:.2f}% of variance explained)")
-print(f"RMSE (Original Scale)  : INR {rmse:,.2f}")
-print(f"RMSE (Normalized Scale): {rmse_normalized:.4f}\n")
+print(f"RMSE (Normalized Scale): {rmse:.4f}")
+print(f"RMSE (Original Scale)  : INR {rmse_original:,.2f} (~INR {rmse_original/1e5:.2f} Lakhs)\n")
 
-# Feature Coefficients (Impact on Price)
+# Feature Coefficients (Impact on Normalized Price)
 coefficients = pd.DataFrame({
     'Feature': X.columns,
     'Coefficient': model.coef_
 }).sort_values(by='Coefficient', ascending=False)
 
-print("Feature Coefficients (Ranked by Impact on House Price):")
+print("Feature Coefficients (Ranked by Impact on Normalized House Price):")
 for _, row in coefficients.iterrows():
-    print(f"  {row['Feature']:<32}: {row['Coefficient']:>14,.2f}")
+    print(f"  {row['Feature']:<32}: {row['Coefficient']:>10.4f}")
 
 # Actual vs Predicted Plot
 plt.figure(figsize=(8, 6))
-plt.scatter(y_test / 1e6, y_pred / 1e6, color='steelblue', alpha=0.75, edgecolors='black', linewidth=0.5)
-min_val = min(y_test.min(), y_pred.min()) / 1e6
-max_val = max(y_test.max(), y_pred.max()) / 1e6
+plt.scatter(y_test, y_pred, color='steelblue', alpha=0.75, edgecolors='black', linewidth=0.5)
+min_val = min(y_test.min(), y_pred.min())
+max_val = max(y_test.max(), y_pred.max())
 plt.plot([min_val, max_val], [min_val, max_val], color='red', linestyle='--', linewidth=1.5, label='Perfect Fit (y = x)')
 
-plt.title('Actual vs Predicted House Prices', fontsize=13)
-plt.xlabel('Actual Price (in Millions INR)', fontsize=11)
-plt.ylabel('Predicted Price (in Millions INR)', fontsize=11)
+plt.title('Actual vs Predicted House Prices (Normalized)', fontsize=13)
+plt.xlabel('Actual Price (Normalized [0, 1])', fontsize=11)
+plt.ylabel('Predicted Price (Normalized [0, 1])', fontsize=11)
 plt.legend()
 plt.grid(True, linestyle=':', alpha=0.6)
-plt.annotate(f'$R^2 = {r2:.3f}$\nRMSE = INR {rmse/1e6:.2f}M', 
-             xy=(0.05, 0.85), xycoords='axes fraction',
+plt.annotate(f'$R^2 = {r2:.3f}$\nRMSE = {rmse:.4f}\n(~INR {rmse_original/1e5:.2f}L)', 
+             xy=(0.05, 0.82), xycoords='axes fraction',
              bbox=dict(boxstyle='round,pad=0.4', facecolor='white', edgecolor='gray', alpha=0.9))
 plt.tight_layout()
 plt.savefig('actual_vs_predicted.png', dpi=300)

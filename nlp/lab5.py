@@ -4,57 +4,77 @@ from nltk.corpus import stopwords
 import pandas as pd
 import numpy as np
 
-# Chosen paragraph
+# Paragraph
 paragraph = (
-    "Natural language processing enables computers to understand human language. "
-    "Machine learning models analyze text data and extract meaningful insights. "
-    "These intelligent models process language and build smart conversational systems."
+    "Quant developers build financial software. "
+    "They analyze market data and execute trades. "
+    "Fast systems help traders make decisions."
 )
 
-print("Paragraph:")
-print(paragraph)
+print("PARAGRAPH:\n", paragraph)
 
 # a. Sentence Tokenization
 sentences = sent_tokenize(paragraph)
-print("\na. Sentence Tokenization:")
-for i, s in enumerate(sentences, 1):
-    print(f"Sentence {i}: {s}")
+print("\nA. SENTENCE TOKENIZATION")
+for i, sentence in enumerate(sentences, 1):
+    print(f"{i}. {sentence}")
 
 # b. Word Tokenization
-tokenized_sentences = [word_tokenize(s) for s in sentences]
-print("\nb. Word Tokenization:")
-for i, tokens in enumerate(tokenized_sentences, 1):
-    print(f"Sentence {i}: {tokens}")
+tokenized = [word_tokenize(s) for s in sentences]
+print("\nB. WORD TOKENIZATION")
+for i, words in enumerate(tokenized, 1):
+    print(f"{i}. {words}")
 
 # c. Stop Word Removal
 stop_words = set(stopwords.words("english"))
-cleaned_sentences = [
-    [w.lower() for w in tokens if w.isalnum() and w.lower() not in stop_words]
-    for tokens in tokenized_sentences
+cleaned = [
+    [w.lower() for w in words
+     if w.isalnum() and w.lower() not in stop_words]
+    for words in tokenized
 ]
-print("\nc. Stop Word Removal:")
-for i, words in enumerate(cleaned_sentences, 1):
-    print(f"Sentence {i}: {words}")
+
+print("\nC. STOP WORD REMOVAL")
+for i, words in enumerate(cleaned, 1):
+    print(f"{i}. {words}")
 
 # d. Vocabulary Creation
-all_words = [w for s in cleaned_sentences for w in s]
-vocabulary = sorted(list(set(all_words)))
-print(f"\nd. Vocabulary Creation:\nVocabulary ({len(vocabulary)} words): {vocabulary}")
+all_words = [w for sentence in cleaned for w in sentence]
+vocabulary = sorted(set(all_words))
 
-# e. Counting number of words present in the sentences that matches the vocabulary
-print("\ne. Counting Matching Words in Sentences:")
-for i, words in enumerate(cleaned_sentences, 1):
-    print(f"Sentence {i} (Total {len(words)}): {dict(Counter(words))}")
+print(f"\nD. VOCABULARY ({len(vocabulary)} WORDS)")
+print(vocabulary)
 
-# f. Create Document Vector
+# e. Word Count in Each Sentence
+print("\nE. WORD COUNTS")
+for i, words in enumerate(cleaned, 1):
+    print(f"Sentence {i}: {dict(Counter(words))}")
+
+# f. Document Vector
 doc_counts = Counter(all_words)
-doc_vector = [doc_counts[w] for w in vocabulary]
-print(f"\nf. Document Vector:\nVector: {doc_vector}\nWord mapping: {dict(zip(vocabulary, doc_vector))}")
+doc_vector = [doc_counts[word] for word in vocabulary]
 
-# g. Create Matrix of each sentence
-sentence_matrix = [[Counter(s)[w] for w in vocabulary] for s in cleaned_sentences]
+print("\nF. DOCUMENT VECTOR")
+print("Vector :", doc_vector)
+print("Mapping:", dict(zip(vocabulary, doc_vector)))
+
+# g. Sentence Matrix / Document-Term Matrix
+matrix = [
+    [Counter(sentence)[word] for word in vocabulary]
+    for sentence in cleaned
+]
+
+df = pd.DataFrame(
+    matrix,
+    index=[f"Sentence {i}" for i in range(1, len(sentences) + 1)],
+    columns=vocabulary
+)
+
 pd.set_option("display.max_columns", None)
 pd.set_option("display.width", 1000)
-df = pd.DataFrame(sentence_matrix, index=[f"Sentence {i}" for i in range(1, len(sentences) + 1)], columns=vocabulary)
 
-print(f"\ng. Sentence Matrix:\n2D Array:\n{np.array(sentence_matrix)}\n\nDocument-Term Matrix:\n{df}")
+print("\nG. SENTENCE MATRIX")
+print("2D Array:")
+print(np.array(matrix))
+
+print("\nDocument-Term Matrix:")
+print(df)

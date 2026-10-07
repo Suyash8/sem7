@@ -1,66 +1,84 @@
-# Practical 6 - Question 1: Research Report
-## Influence of Daily Study Hours on Examination Performance
+# Practical 6 – Question 1: Correlation & Regression Analysis
 
----
+## Research Question
 
-### 1. Objective
-The primary objective of this empirical study is to investigate whether the number of daily study hours has a significant influence on undergraduate students' examination scores. Specifically, the investigation evaluates the direction, strength, and predictive capacity of the relationship between study duration ($X$) and academic achievement ($Y$).
+**Does the number of hours students study per day influence their examination scores?**
 
----
+## Scenario
 
-### 2. Method
-A quantitative observational design was employed with a sample of $N = 10$ undergraduate students ($S_1$ through $S_{10}$). For each participant:
-- **Independent Variable ($X$):** Average daily study time (measured in hours/day).
-- **Dependent Variable ($Y$):** Examination performance (measured as a percentage score out of 100%).
+A researcher collects data from 10 undergraduate students. Each student's average daily study time and examination score are recorded. The data are analyzed to examine the relationship between study hours and examination performance.
 
-Data analysis was conducted using Python ([correlation_analysis.py](file:///home/illionar/Projects/college/sem7/stats/6/q1/correlation_analysis.py)) with `scipy.stats`, `pandas`, and `numpy`. The statistical methodology comprised:
-1. **Descriptive Statistics:** Evaluation of central tendency (mean, median), dispersion (standard deviation, minimum, maximum, variance) for examination scores and study hours.
-2. **Bivariate Correlation Analysis:** Computation of the Pearson product-moment correlation coefficient ($r$) and its two-tailed significance ($p$-value).
-3. **Ordinary Least Squares (OLS) Linear Regression:** Modeling the functional relationship $\hat{Y} = \beta_0 + \beta_1 X$ and coefficient of determination ($R^2$).
-4. **Graphical Visualization:** A scatter plot with the fitted regression line and confidence metrics.
+## Objective
 
----
+To investigate the relationship between students' average daily study hours and their examination scores using descriptive statistics, a scatter plot, Pearson correlation, and linear regression analysis.
 
-### 3. Results
+## Method
 
-#### A. Descriptive Statistics for Examination Scores and Study Hours
-| Variable | Mean | Median | Minimum | Maximum | Sample Std Dev ($s$) | Pop Std Dev ($\sigma$) |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Exam Score (%)** | **66.20%** | **66.00%** | **48.00%** | **85.00%** | **12.45%** | **11.81%** |
-| **Study Hours/Day** | **3.50 hrs** | **3.50 hrs** | **1.00 hr** | **6.00 hrs** | **1.58 hrs** | **1.50 hrs** |
+A quantitative observational approach was used with data from **10 undergraduate students**.
 
-*Note: Sample standard deviations are calculated using Bessel's correction ($n-1 = 9$).*
+* **Independent variable (X):** Average study hours per day
+* **Dependent variable (Y):** Examination score (%)
 
-#### B. Correlation and Regression Parameters
-- **Sum of Products $\sum (X - \bar{X})(Y - \bar{Y})$:** $175.00$
-- **Sum of Squares for $X$ ($\sum (X - \bar{X})^2$):** $22.50$
-- **Sum of Squares for $Y$ ($\sum (Y - \bar{Y})^2$):** $1395.60$
-- **Pearson Correlation Coefficient ($r$):**
-  $$r = \frac{175.00}{\sqrt{22.50 \times 1395.60}} = \frac{175.00}{177.2033} = \mathbf{0.9876}$$
-- **Statistical Significance:** $t = 17.77, df = 8, p = 1.03 \times 10^{-7} \ (< .001)$
-- **Coefficient of Determination ($R^2$):**
-  $$R^2 = (0.9876)^2 = \mathbf{0.9753} \quad (97.53\%)$$
-- **Fitted Regression Model:**
-  $$\text{Exam Score (\%)} = 38.98 + 7.78 \times (\text{Study Hours})$$
+The examination scores were summarized using the **mean, median, minimum, maximum, and standard deviation**. A scatter plot was used to visualize the relationship between study hours and examination scores. The **Pearson correlation coefficient (r)** was calculated to determine the direction and strength of the linear relationship. Linear regression was also used to describe the relationship between the two variables.
 
-#### C. Scatter Plot
-The relationship and fitted linear trajectory are illustrated below:
+## Results
 
-![Scatter Plot](scatter_plot.png)
+### Descriptive Statistics
 
----
+| Statistic                 | Examination Score |
+| ------------------------- | ----------------: |
+| Mean                      |        **66.20%** |
+| Median                    |        **66.00%** |
+| Minimum                   |           **48%** |
+| Maximum                   |           **85%** |
+| Sample Standard Deviation |        **12.45%** |
 
-### 4. Interpretation
-1. **Direction of Relationship:**  
-   The Pearson correlation coefficient is strongly positive ($r = +0.9876$). This confirms a **positive linear relationship**, meaning that higher daily study hours are systematically paired with higher examination scores.
-2. **Strength of Relationship:**  
-   With $|r| = 0.9876$, the association is **exceptionally strong** (near-perfect linearity, far exceeding the conventional benchmark of $|r| \ge 0.70$ for strong correlations).
-3. **Explained Variance ($R^2$):**  
-   The coefficient of determination $R^2 = 0.9753$ reveals that **97.53% of the total variance in students' examination scores is directly attributable to differences in daily study hours**, leaving only 2.47% to external or unmeasured factors (e.g., prior knowledge, exam stress).
-4. **Predictive Rate:**  
-   The regression slope indicates that for each additional hour of daily study, examination performance is expected to rise by an estimated **7.78 percentage points**. The $p$-value ($p < .001$) rules out random sampling fluctuation as a cause.
+The mean study time was **3.50 hours/day**, with a sample standard deviation of **1.58 hours**.
 
----
+### Pearson Correlation
 
-### 5. Conclusion
-The findings offer strong statistical evidence that daily study duration heavily and positively influences undergraduate examination performance. Increasing daily study time leads to consistent, substantial gains in academic test scores. Consequently, academic support interventions emphasizing structured, dedicated daily study habits are strongly recommended to maximize student success.
+The Pearson correlation coefficient was:
+
+$$
+r = 0.9876
+$$
+
+The corresponding p-value was:
+
+$$
+p = 1.03\times10^{-7}
+$$
+
+Since \(p<0.05\), the correlation is statistically significant.
+
+### Regression Analysis
+
+The fitted regression equation was:
+
+$$
+\hat{Y}=38.98+7.78X
+$$
+
+where \(X\) represents study hours per day and \(\hat{Y}\) represents the predicted examination score.
+
+The coefficient of determination was:
+
+$$
+R^2=0.9753
+$$
+
+Thus, the model explains approximately **97.53% of the variation in examination scores** within this sample.
+
+### Scatter Plot
+
+A scatter plot of **study hours/day against examination score (%)** shows that the observations follow a clear upward linear pattern.
+
+## Interpretation
+
+The Pearson correlation coefficient of **\(r=+0.9876\)** indicates a **very strong positive linear relationship** between study hours and examination scores. In this sample, students who reported more daily study hours generally obtained higher examination scores.
+
+The regression slope of **7.78** indicates that an additional hour of study is associated with an estimated increase of approximately **7.78 percentage points** in the examination score. However, because this is an observational study, the results demonstrate an association and do not by themselves establish that increased study time causes higher scores.
+
+## Conclusion
+
+The analysis shows a **strong and statistically significant positive relationship** between daily study hours and examination scores. Students with higher reported study times tended to achieve higher examination scores in the given sample. The high correlation and \(R^2\) value indicate a strong linear association between the two variables.

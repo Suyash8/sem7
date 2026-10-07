@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:uml="http://schema.omg.org/spec/UML/2.1">
+  <xmi:Documentation exporter="umbrello uml modeller 26.04.3 http://umbrello.kde.org" exporterVersion="2.0.4"/>
+  <uml:Model xmi:id="m1" name="UML Model">
+    <packagedElement xmi:type="uml:Stereotype" xmi:id="folder" name="folder"/>
+    <packagedElement xmi:type="uml:Stereotype" xmi:id="dataType" name="dataType"/>
+    <packagedElement xmi:type="uml:Model" xmi:id="Logical_View" name="Logical View" stereotype="folder">
+      <uml:Package xmi:id="Datatypes" name="Datatypes" stereotype="folder">
+        <packagedElement xmi:type="uml:DataType" xmi:id="u3VUEVcAnPBg1" name="char" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uz4cDj6Fn5miy" name="int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uoYzgs6wJMBs4" name="float" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="ujXAkRRKjrJoE" name="double" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="ug6Lld2ck0dpJ" name="bool" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="u6uXuWTqLw5cq" name="string" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="u4TVHciIznJXg" name="unsigned char" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="ukFfROttOuq9g" name="signed char" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uhokxQRvVHbDT" name="unsigned int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uqaGp5NiiIzFc" name="signed int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uDoZZTHUI90xo" name="short int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uMQJSOseq6n7F" name="unsigned short int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="u3AIs4rL308fp" name="signed short int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="u2o29RWViB8i5" name="long int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uYAUinQ07GVlz" name="signed long int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uPJLI785mtIOd" name="unsigned long int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uvBJt7J2q6cYa" name="long double" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uFi2NXNj2Lulk" name="wchar_t" stereotype="dataType"/>
+      </uml:Package>
+      <xmi:Extension extender="umbrello">
+        <diagrams resolution="96">
+          <diagram xmi.id="upwQ3ol1t1giO" name="class diagram" type="1" documentation="" backgroundcolor="#ffffff" usebackgroundcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" griddotcolor="#d3d3d3" linecolor="#990000" linewidth="0" textcolor="#000000" usefillcolor="1" usealignmentguides="1" showattribassocs="1" showatts="1" showattsig="1" showops="1" showopsig="1" showpackage="1" showpubliconly="0" showscope="1" showstereotype="2" localid="-1" showgrid="0" snapgrid="0" snapcsgrid="0" snapx="25" snapy="25" zoom="21" canvasheight="800" canvaswidth="1100" isopen="1">
+            <widgets/>
+            <messages/>
+            <associations/>
+          </diagram>
+          <diagram xmi.id="u1TusRX5a7jds" name="Restaurant Management System" type="5" documentation="" backgroundcolor="#ffffff" usebackgroundcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" griddotcolor="#d3d3d3" linecolor="#990000" linewidth="0" textcolor="#000000" usefillcolor="1" usealignmentguides="1" showattribassocs="1" showatts="1" showattsig="1" showops="1" showopsig="1" showpackage="1" showpubliconly="0" showscope="1" showstereotype="2" localid="-1" showgrid="0" snapgrid="0" snapcsgrid="0" snapx="25" snapy="25" zoom="100" canvasheight="800" canvaswidth="1100" isopen="1">
+            <widgets>
+              <boxwidget xmi.id="u8uG4NtiLNgBr" localid="u4zJ6BlndtEqG" textcolor="#000000" linecolor="#000000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="0" x="160" y="122" width="749" height="582" isinstance="0" showstereotype="2"/>
+              <statewidget xmi.id="ueln0SH4Ts19P" localid="uG8meFCpyDXKg" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="475" y="57" width="40" height="28" isinstance="0" showstereotype="2" statename="Idle" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="u2SXPmCvRqLG8" localid="uwLrWAuj8fpSn" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="496" y="8" width="15" height="15" isinstance="0" showstereotype="2" statename="" documentation="" statetype="2">
+                <Activities/>
+              </statewidget>
+            </widgets>
+            <messages/>
+            <associations/>
+          </diagram>
+          <diagram xmi.id="uG5DHiu7FhtkQ" name="Order" type="5" documentation="" backgroundcolor="#ffffff" usebackgroundcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" griddotcolor="#d3d3d3" linecolor="#990000" linewidth="0" textcolor="#000000" usefillcolor="1" usealignmentguides="1" showattribassocs="1" showatts="1" showattsig="1" showops="1" showopsig="1" showpackage="1" showpubliconly="0" showscope="1" showstereotype="2" localid="-1" showgrid="0" snapgrid="0" snapcsgrid="0" snapx="25" snapy="25" zoom="70" canvasheight="800" canvaswidth="1100" isopen="1">
+            <widgets>
+              <statewidget xmi.id="uE5q8EBxxDmRz" localid="uKSBptnsAnLUx" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="675" y="46.5" width="78" height="28" isinstance="0" showstereotype="2" statename="Preparing" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="u8lKZdaDwxTld" localid="uCQAy1NLQ3nKz" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="391" y="170" width="88" height="28" isinstance="0" showstereotype="2" statename="Completed" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uTqPaisbZTGv2" localid="uP1aUvGE51Iua" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="975" y="46.5" width="53" height="28" isinstance="0" showstereotype="2" statename="Ready" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uZPWKkrXaCyJQ" localid="uNdgAin80KFEb" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="75" y="46.5" width="102" height="28" isinstance="0" showstereotype="2" statename="Order Placed" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="ut6a9zItAMofg" localid="uLwrr9xHQtIDV" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="648.5" y="170" width="131" height="28" isinstance="0" showstereotype="2" statename="Payment Pending" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="ultxcgRX0YzLd" localid="uLIeLNetzHpyv" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="972.5" y="170" width="58" height="28" isinstance="0" showstereotype="2" statename="Served" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uYtSKMWy0MKuJ" localid="uuFLOBpgDmprE" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="-67" y="53" width="15" height="15" isinstance="0" showstereotype="2" statename="" documentation="" statetype="0">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uJhgaOWUCmuSj" localid="ulQ8IPOMpQzKR" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="370" y="46.5" width="130" height="28" isinstance="0" showstereotype="2" statename="Order Confirmed" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uMY98NTGqIbqd" localid="u4mrf2PJYaLSW" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="247" y="299.5" width="15" height="15" isinstance="0" showstereotype="2" statename="" documentation="" statetype="2">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uixr7h0V3eupW" localid="uHugZd5Fo5h86" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="86.5" y="170" width="79" height="28" isinstance="0" showstereotype="2" statename="Cancelled" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+            </widgets>
+            <messages/>
+            <associations>
+              <assocwidget xmi.id="unogMiOoxgnMF" localid="u6c0bl9TKZjI7" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uJhgaOWUCmuSj" widgetbid="uixr7h0V3eupW" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <floatingtext xmi.id="ulVhX7MIIaB5b" localid="uCosTcvPWzcgG" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular,0,0" autoresize="1" x="267.75" y="122.25" width="96" height="22" isinstance="0" showstereotype="2" text="Cancel order" pretext="" posttext="" role="703"/>
+                <linepath layout="Direct">
+                  <startpoint startx="370" starty="74.5"/>
+                  <endpoint endx="165.5" endy="170"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uxZVH2lHVMaLF" localid="uqfbPBIT0N5AC" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uYtSKMWy0MKuJ" widgetbid="uZPWKkrXaCyJQ" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="-52" starty="60.5"/>
+                  <endpoint endx="75" endy="60.5"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uIz0TCDvHXTLr" localid="udkEda1kkZBZP" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uZPWKkrXaCyJQ" widgetbid="uJhgaOWUCmuSj" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <floatingtext xmi.id="u0vlSoik2WMqE" localid="u1Z9lHpjXe5or" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular,0,0" autoresize="1" x="210" y="57" width="104" height="22" isinstance="0" showstereotype="2" text="Confirm order" pretext="" posttext="" role="703"/>
+                <linepath layout="Direct">
+                  <startpoint startx="177" starty="60.5"/>
+                  <endpoint endx="370" endy="60.5"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uJyBu4oXrPHth" localid="uxGcwxOiBVkWF" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uE5q8EBxxDmRz" widgetbid="uTqPaisbZTGv2" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <floatingtext xmi.id="uiTVxDF7jFx3A" localid="ugBhv828CxhPH" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular,0,0" autoresize="1" x="864" y="60.5" width="84" height="22" isinstance="0" showstereotype="2" text="Food ready" pretext="" posttext="" role="703"/>
+                <linepath layout="Direct">
+                  <startpoint startx="753" starty="60.5"/>
+                  <endpoint endx="975" endy="60.5"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uKGsWRUunaZOF" localid="ukVBHd1iPTOTo" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="ultxcgRX0YzLd" widgetbid="ut6a9zItAMofg" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <floatingtext xmi.id="uuiwmFfdxEw43" localid="uaNrY28LqgOn4" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular,0,0" autoresize="1" x="843.494" y="184" width="94" height="22" isinstance="0" showstereotype="2" text="Generate bill" pretext="" posttext="" role="703"/>
+                <linepath layout="Direct">
+                  <startpoint startx="972.5" starty="184"/>
+                  <endpoint endx="779.5" endy="184"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="ucvP6rB0wswOB" localid="uNKWpajyVMESM" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uTqPaisbZTGv2" widgetbid="ultxcgRX0YzLd" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <floatingtext xmi.id="uF9tNzQBhdSLi" localid="uUhlIdnG9oqbD" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular,0,0" autoresize="1" x="1001.5" y="99.6374" width="87" height="22" isinstance="0" showstereotype="2" text="Serve order" pretext="" posttext="" role="703"/>
+                <linepath layout="Direct">
+                  <startpoint startx="1001.5" starty="74.5"/>
+                  <endpoint endx="1001.5" endy="170"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uzCWmpkTLkctQ" localid="uytj0ygWFt51O" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uJhgaOWUCmuSj" widgetbid="uE5q8EBxxDmRz" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <floatingtext xmi.id="uzuxTSdggdmZy" localid="uVUw43Asp13bj" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular,0,0" autoresize="1" x="535.5" y="63.5" width="113" height="22" isinstance="0" showstereotype="2" text="Send to kitchen" pretext="" posttext="" role="703"/>
+                <linepath layout="Direct">
+                  <startpoint startx="500" starty="60.5"/>
+                  <endpoint endx="675" endy="60.5"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uuwc0fRRbcR0E" localid="uofSHvYOImTZa" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="u8lKZdaDwxTld" widgetbid="uMY98NTGqIbqd" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="414.455" starty="198"/>
+                  <endpoint endx="262" endy="301.889"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uW8QGCqzMx6ex" localid="uG5pYKDrqaRec" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uixr7h0V3eupW" widgetbid="uMY98NTGqIbqd" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="140.626" starty="198"/>
+                  <endpoint endx="247" endy="299.821"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="u6gnHISwWWpqF" localid="uEUxtQxXGblp7" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="ut6a9zItAMofg" widgetbid="u8lKZdaDwxTld" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <floatingtext xmi.id="uE52jxFn5hXSj" localid="ua8nWnA4r30nB" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular,0,0" autoresize="1" x="500" y="187" width="142" height="22" isinstance="0" showstereotype="2" text="Payment successful" pretext="" posttext="" role="703"/>
+                <linepath layout="Direct">
+                  <startpoint startx="648.5" starty="184"/>
+                  <endpoint endx="479" endy="184"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="utIvvk3LWlgcE" localid="uTDoSBoFGoF8Z" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="ut6a9zItAMofg" widgetbid="ut6a9zItAMofg" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <floatingtext xmi.id="uKqf3gmk8L6Wh" localid="ujyKsJcpBI3Kj" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular,0,0" autoresize="1" x="638.5" y="101.188" width="151" height="22" isinstance="0" showstereotype="2" text="Payment failed / retry" pretext="" posttext="" role="703"/>
+                <linepath layout="Polyline">
+                  <startpoint startx="681.25" starty="170"/>
+                  <endpoint endx="746.75" endy="170"/>
+                  <point x="681.25" y="120"/>
+                  <point x="746.75" y="120"/>
+                </linepath>
+              </assocwidget>
+            </associations>
+          </diagram>
+        </diagrams>
+      </xmi:Extension>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Model" xmi:id="Use_Case_View" name="Use Case View" stereotype="folder"/>
+    <packagedElement xmi:type="uml:Model" xmi:id="Component_View" name="Component View" stereotype="folder"/>
+    <packagedElement xmi:type="uml:Model" xmi:id="Deployment_View" name="Deployment View" stereotype="folder"/>
+    <packagedElement xmi:type="uml:Model" xmi:id="Entity_Relationship_Model" name="Entity Relationship Model" stereotype="folder"/>
+  </uml:Model>
+  <xmi:Extension extender="umbrello">
+    <docsettings viewid="u1TusRX5a7jds" documentation="" uniqueid="u4zJ6BlndtEqG"/>
+    <listview>
+      <listitem id="Views" type="800" open="1">
+        <listitem id="Component_View" type="821" open="1"/>
+        <listitem id="Deployment_View" type="827" open="1"/>
+        <listitem id="Entity_Relationship_Model" type="836" open="1"/>
+        <listitem id="Logical_View" type="801" open="1">
+          <listitem id="upwQ3ol1t1giO" type="807" label="class diagram" open="0"/>
+          <listitem id="Datatypes" type="830" open="0">
+            <listitem id="ug6Lld2ck0dpJ" type="829" open="0"/>
+            <listitem id="ujXAkRRKjrJoE" type="829" open="0"/>
+            <listitem id="uoYzgs6wJMBs4" type="829" open="0"/>
+            <listitem id="uvBJt7J2q6cYa" type="829" open="0"/>
+            <listitem id="u2o29RWViB8i5" type="829" open="0"/>
+            <listitem id="uDoZZTHUI90xo" type="829" open="0"/>
+            <listitem id="ukFfROttOuq9g" type="829" open="0"/>
+            <listitem id="uqaGp5NiiIzFc" type="829" open="0"/>
+            <listitem id="uYAUinQ07GVlz" type="829" open="0"/>
+            <listitem id="u3AIs4rL308fp" type="829" open="0"/>
+            <listitem id="u6uXuWTqLw5cq" type="829" open="0"/>
+            <listitem id="u4TVHciIznJXg" type="829" open="0"/>
+            <listitem id="uhokxQRvVHbDT" type="829" open="0"/>
+            <listitem id="uPJLI785mtIOd" type="829" open="0"/>
+            <listitem id="uMQJSOseq6n7F" type="829" open="0"/>
+            <listitem id="uFi2NXNj2Lulk" type="829" open="0"/>
+          </listitem>
+          <listitem id="uG5DHiu7FhtkQ" type="808" label="Order" open="0"/>
+          <listitem id="u1TusRX5a7jds" type="808" label="Restaurant Management System" open="0"/>
+        </listitem>
+        <listitem id="Use_Case_View" type="802" open="1"/>
+      </listitem>
+    </listview>
+    <codegeneration>
+      <codegenerator language="C++"/>
+    </codegeneration>
+  </xmi:Extension>
+</xmi:XMI>

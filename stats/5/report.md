@@ -13,13 +13,14 @@ A real estate company wishes to optimize the sale prices of properties in the De
 The entire pipeline is implemented in [multiple_linear_regression.py](file:///home/illionar/Projects/college/sem7/stats/5/multiple_linear_regression.py) with the following steps:
 
 ### Step 1: Data Normalization
-Continuous numerical attributes (`area`, `bedrooms`, `bathrooms`, `stories`, `parking`) have distinct unit scales. Min-Max normalization was applied to rescale all numerical features to the range $[0, 1]$:
+Continuous numerical attributes (`price`, `area`, `bedrooms`, `bathrooms`, `stories`, `parking`) have distinct unit scales. Min-Max normalization was applied to rescale all numerical features (including the target variable `price`) to the range $[0, 1]$:
 
 $$X_{\text{norm}} = \frac{X - X_{\text{min}}}{X_{\text{max}} - X_{\text{min}}}$$
 
 #### Summary Statistics (Before vs. After Normalization):
 | Feature | Raw Min | Raw Mean | Raw Std | Raw Max | Normalized Min | Normalized Mean | Normalized Max |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Price** (INR) | ₹1,750,000.00 | ₹4,766,729.25 | ₹1,870,439.62 | ₹13,300,000.00 | 0.00 | 0.26 | 1.00 |
 | **Area** (sq. ft) | 1,650.00 | 5,150.54 | 2,170.14 | 16,200.00 | 0.00 | 0.24 | 1.00 |
 | **Bedrooms** | 1.00 | 2.97 | 0.74 | 6.00 | 0.00 | 0.39 | 1.00 |
 | **Bathrooms** | 1.00 | 1.29 | 0.50 | 4.00 | 0.00 | 0.10 | 1.00 |
@@ -55,28 +56,28 @@ An Ordinary Least Squares (OLS) `LinearRegression` model was trained on the trai
 | :--- | :--- | :--- |
 | **Pearson $r$** | **0.8210** | Strong positive linear correlation between actual prices ($y$) and predicted prices ($\hat{y}$). |
 | **$R^2$ Score** | **0.6529** | Explains **65.29%** of the variance in property sale prices on unseen test data. |
-| **RMSE (Original Scale)** | **₹1,324,506.96** | Mean prediction error is approximately ₹13.25 Lakhs. |
-| **RMSE (Normalized Scale)** | **0.1147** | Relative root mean squared error over the entire price range. |
-| **Base Intercept** | **₹2,228,080.97** | Estimated base property value with all baseline attributes. |
+| **RMSE (Normalized Scale)** | **0.1147** | Root mean squared error on normalized scale $[0, 1]$ (equivalent to ~11.47% relative error). |
+| **RMSE (Original Scale Reference)** | **₹1,324,506.96** | Mean prediction error rescaled back to INR (~₹13.25 Lakhs). |
+| **Base Intercept** | **0.0414** | Estimated baseline normalized price when all predictor variables are at 0. |
 
-### Feature Coefficients (Ranked by Influence on Price)
-Since numerical predictors were scaled to $[0, 1]$ and categorical predictors are binary $\{0, 1\}$, coefficient magnitudes directly reflect feature importance:
+### Feature Coefficients (Ranked by Influence on Normalized Price)
+Since all predictors and target are scaled to $[0, 1]$, coefficient magnitudes directly reflect relative importance:
 
-| Feature | Coefficient (INR) | Impact Description |
+| Feature | Coefficient | Impact Description |
 | :--- | :---: | :--- |
-| `area` | +₹3,433,346.11 | Largest contributor; scaling from minimum to maximum area adds ~₹34.33 Lakhs. |
-| `bathrooms` | +₹3,283,334.36 | Major value driver; each additional bathroom substantially increases price. |
-| `stories` | +₹1,222,429.78 | Multi-story properties command strong premium (~₹12.22 Lakhs total span). |
-| `airconditioning` | +₹791,426.74 | Presence of AC adds ~₹7.91 Lakhs to property value. |
-| `hotwaterheating` | +₹684,649.89 | Water heating system adds ~₹6.85 Lakhs. |
-| `parking` | +₹674,525.74 | Available parking space adds up to ~₹6.75 Lakhs. |
-| `prefarea` | +₹629,890.57 | Located in preferred locality adds ~₹6.30 Lakhs. |
-| `basement` | +₹390,251.18 | Presence of basement adds ~₹3.90 Lakhs. |
-| `bedrooms` | +₹383,893.51 | Additional bedrooms increase price (~₹3.84 Lakhs total span). |
-| `mainroad` | +₹367,919.95 | Direct connectivity to main road adds ~₹3.68 Lakhs. |
-| `guestroom` | +₹231,610.04 | Guestroom availability adds ~₹2.32 Lakhs. |
-| `furnishingstatus_semi-furnished` | -₹126,881.82 | Discount of ~₹1.27 Lakhs compared to fully furnished. |
-| `furnishingstatus_unfurnished` | -₹413,645.06 | Discount of ~₹4.14 Lakhs compared to fully furnished. |
+| `area` | +0.2973 | Largest contributor; maximum increase in area adds ~0.297 to normalized price. |
+| `bathrooms` | +0.2843 | Major value driver; each additional bathroom significantly raises property price. |
+| `stories` | +0.1058 | Multi-story properties command strong premium (+0.106 normalized price span). |
+| `airconditioning` | +0.0685 | Presence of AC adds ~0.069 to normalized value. |
+| `hotwaterheating` | +0.0593 | Water heating system adds ~0.059 to value. |
+| `parking` | +0.0584 | Available parking space adds up to ~0.058. |
+| `prefarea` | +0.0545 | Located in preferred locality adds ~0.055. |
+| `basement` | +0.0338 | Presence of basement adds ~0.034. |
+| `bedrooms` | +0.0332 | Additional bedrooms increase price (+0.033). |
+| `mainroad` | +0.0319 | Direct connectivity to main road adds ~0.032. |
+| `guestroom` | +0.0201 | Guestroom availability adds ~0.020. |
+| `furnishingstatus_semi-furnished` | -0.0110 | Minor discount (-0.011) compared to fully furnished. |
+| `furnishingstatus_unfurnished` | -0.0358 | Discount (-0.036) compared to fully furnished. |
 
 ---
 

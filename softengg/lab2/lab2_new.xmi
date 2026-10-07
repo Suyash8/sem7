@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:uml="http://schema.omg.org/spec/UML/2.1">
+  <xmi:Documentation exporter="umbrello uml modeller 26.04.3 http://umbrello.kde.org" exporterVersion="2.0.4"/>
+  <uml:Model xmi:id="m1" name="UML Model">
+    <packagedElement xmi:type="uml:Stereotype" xmi:id="folder" name="folder"/>
+    <packagedElement xmi:type="uml:Stereotype" xmi:id="dataType" name="dataType"/>
+    <packagedElement xmi:type="uml:Model" xmi:id="Logical_View" name="Logical View" stereotype="folder">
+      <uml:Package xmi:id="Datatypes" name="Datatypes" stereotype="folder">
+        <packagedElement xmi:type="uml:DataType" xmi:id="uGGQLDxMYXFa0" name="char" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uMRer8Ff19txM" name="int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uRTHgg9GJdj4d" name="float" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uBtj8j3JiO6ZO" name="double" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="u3lDtf4ve7Vi2" name="bool" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uzGjauYIIw0gx" name="string" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uOPIbsRqownZX" name="unsigned char" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uQgJpLS91KUiV" name="signed char" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="umEvqFo4MpHq3" name="unsigned int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uIyjWqJSMiZ6y" name="signed int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uY17FhQxATinF" name="short int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uQ5nErKXHKvR2" name="unsigned short int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="unPTjxVrKGcIa" name="signed short int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uR0cMwaWpsJt7" name="long int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="ucSsQgv4ilsav" name="signed long int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uyjzfd9p7FX25" name="unsigned long int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uMHlGr9DVBBBe" name="long double" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="usl8Y6WOPW3mI" name="wchar_t" stereotype="dataType"/>
+      </uml:Package>
+      <xmi:Extension extender="umbrello">
+        <diagrams resolution="96">
+          <diagram xmi.id="uk2oluomANTqG" name="class diagram" type="1" documentation="" backgroundcolor="#ffffff" usebackgroundcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" griddotcolor="#d3d3d3" linecolor="#990000" linewidth="0" textcolor="#000000" usefillcolor="1" usealignmentguides="1" showattribassocs="1" showatts="1" showattsig="1" showops="1" showopsig="1" showpackage="1" showpubliconly="0" showscope="1" showstereotype="2" localid="-1" showgrid="0" snapgrid="0" snapcsgrid="0" snapx="25" snapy="25" zoom="100" canvasheight="800" canvaswidth="1100" isopen="1">
+            <widgets/>
+            <messages/>
+            <associations/>
+          </diagram>
+        </diagrams>
+      </xmi:Extension>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Model" xmi:id="Use_Case_View" name="Use Case View" stereotype="folder">
+      <packagedElement xmi:type="uml:Actor" xmi:id="uq2fRXIq2U36r" name="Member"/>
+      <packagedElement xmi:type="uml:Actor" xmi:id="uUbKUIkhKsb5u" name="Student"/>
+      <packagedElement xmi:type="uml:Actor" xmi:id="ubuUtyBVQvQMj" name="Faculty"/>
+      <packagedElement xmi:type="uml:Actor" xmi:id="upLUaJ1ad8R5d" name="Librarian"/>
+      <packagedElement xmi:type="uml:Actor" xmi:id="uheDabN2qfkiM" name="Notification Service"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="uMCMTVJJUa508" name="Register Member"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="uQgKdUdz7lJVc" name="Approve Registration"/>
+      <packagedElement xmi:type="uml:Association" xmi:id="u1vfXsH5fOSgU" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uSqDF8yYlCt1h" name="" type="upLUaJ1ad8R5d" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uW9AMySdJ01hP" name="" type="uMCMTVJJUa508" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="upwmf3gCwlZbJ" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uGRjb6QFsLxje" name="" type="upLUaJ1ad8R5d" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="ulFjoNjN7IfCK" name="" type="uQgKdUdz7lJVc" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <xmi:Extension extender="umbrello">
+        <diagrams resolution="96">
+          <diagram xmi.id="ugtu2QlBXFM0y" name="Online Library Management System" type="2" documentation="" backgroundcolor="#ffffff" usebackgroundcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" griddotcolor="#d3d3d3" linecolor="#990000" linewidth="0" textcolor="#000000" usefillcolor="1" usealignmentguides="1" showattribassocs="1" showatts="1" showattsig="1" showops="1" showopsig="1" showpackage="1" showpubliconly="0" showscope="1" showstereotype="2" localid="-1" showgrid="0" snapgrid="0" snapcsgrid="0" snapx="25" snapy="25" zoom="100" canvasheight="800" canvaswidth="1100" isopen="1">
+            <widgets>
+              <actorwidget xmi.id="uheDabN2qfkiM" localid="usfVE29ei14yu" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="-48" y="679" width="147" height="147" isinstance="0" showstereotype="2"/>
+              <actorwidget xmi.id="uUbKUIkhKsb5u" localid="uaIC0tRWGZnRF" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular,0,0" autoresize="1" x="-90" y="316" width="64" height="64" isinstance="0" showstereotype="2"/>
+              <actorwidget xmi.id="upLUaJ1ad8R5d" localid="ul4ZDV9o6xv7L" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="-23" y="525" width="72" height="72" isinstance="0" showstereotype="2"/>
+              <usecasewidget xmi.id="uQgKdUdz7lJVc" localid="uqSEiZCcwd6ZO" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="388" y="130" width="157" height="53" isinstance="0" showstereotype="2"/>
+              <actorwidget xmi.id="uq2fRXIq2U36r" localid="ufW4Y1sD7JhXC" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="-12" y="147" width="70" height="70" isinstance="0" showstereotype="2"/>
+              <boxwidget xmi.id="uyvzU9iQtLRSa" localid="uTwKO8cvjG2OC" textcolor="#000000" linecolor="#000000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="0" x="266" y="14" width="438" height="604" isinstance="0" showstereotype="2"/>
+              <actorwidget xmi.id="ubuUtyBVQvQMj" localid="u7AI2Qz4hF9SA" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="59" y="310" width="61" height="61" isinstance="0" showstereotype="2"/>
+              <usecasewidget xmi.id="uMCMTVJJUa508" localid="uAgOdM2SwrrHm" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Google Sans Flex,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" x="385" y="41" width="131" height="53" isinstance="0" showstereotype="2"/>
+            </widgets>
+            <messages/>
+            <associations>
+              <assocwidget xmi.id="u1vfXsH5fOSgU" localid="uJ4g6gIgMYs4V" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" seqnum="" type="503" widgetaid="upLUaJ1ad8R5d" widgetbid="uMCMTVJJUa508" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="44.9149" starty="525"/>
+                  <endpoint endx="427.007" endy="94"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uLqClok4G2Bba" localid="u9oSbfq5mPpcl" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" seqnum="" type="500" widgetaid="uUbKUIkhKsb5u" widgetbid="uq2fRXIq2U36r" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="-42.3855" starty="316"/>
+                  <endpoint endx="5.92169" endy="217"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uHDclfx9QHZBL" localid="ua2ezzgPt3KCL" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" seqnum="" type="500" widgetaid="ubuUtyBVQvQMj" widgetbid="uq2fRXIq2U36r" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="76.7035" starty="310"/>
+                  <endpoint endx="37.6845" endy="217"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="upwmf3gCwlZbJ" localid="uOjo30pWI6M5B" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Google Sans Flex,11,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0" autoresize="1" seqnum="" type="503" widgetaid="upLUaJ1ad8R5d" widgetbid="uQgKdUdz7lJVc" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="49" starty="528.89"/>
+                  <endpoint endx="436.79" endy="183"/>
+                </linepath>
+              </assocwidget>
+            </associations>
+          </diagram>
+        </diagrams>
+      </xmi:Extension>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Model" xmi:id="Component_View" name="Component View" stereotype="folder"/>
+    <packagedElement xmi:type="uml:Model" xmi:id="Deployment_View" name="Deployment View" stereotype="folder"/>
+    <packagedElement xmi:type="uml:Model" xmi:id="Entity_Relationship_Model" name="Entity Relationship Model" stereotype="folder"/>
+  </uml:Model>
+  <xmi:Extension extender="umbrello">
+    <docsettings viewid="ugtu2QlBXFM0y" documentation="" uniqueid="ulFjoNjN7IfCK"/>
+    <listview>
+      <listitem id="Views" type="800" open="1">
+        <listitem id="Component_View" type="821" open="1"/>
+        <listitem id="Deployment_View" type="827" open="1"/>
+        <listitem id="Entity_Relationship_Model" type="836" open="1"/>
+        <listitem id="Logical_View" type="801" open="1">
+          <listitem id="uk2oluomANTqG" type="807" label="class diagram" open="0"/>
+          <listitem id="Datatypes" type="830" open="0">
+            <listitem id="u3lDtf4ve7Vi2" type="829" open="0"/>
+            <listitem id="uGGQLDxMYXFa0" type="829" open="0"/>
+            <listitem id="uBtj8j3JiO6ZO" type="829" open="0"/>
+            <listitem id="uRTHgg9GJdj4d" type="829" open="0"/>
+            <listitem id="uMHlGr9DVBBBe" type="829" open="0"/>
+            <listitem id="uR0cMwaWpsJt7" type="829" open="0"/>
+            <listitem id="uY17FhQxATinF" type="829" open="0"/>
+            <listitem id="uIyjWqJSMiZ6y" type="829" open="0"/>
+            <listitem id="ucSsQgv4ilsav" type="829" open="0"/>
+            <listitem id="unPTjxVrKGcIa" type="829" open="0"/>
+            <listitem id="uzGjauYIIw0gx" type="829" open="0"/>
+            <listitem id="umEvqFo4MpHq3" type="829" open="0"/>
+            <listitem id="uyjzfd9p7FX25" type="829" open="0"/>
+            <listitem id="usl8Y6WOPW3mI" type="829" open="0"/>
+          </listitem>
+        </listitem>
+        <listitem id="Use_Case_View" type="802" open="1">
+          <listitem id="uQgKdUdz7lJVc" type="812" open="1"/>
+          <listitem id="ubuUtyBVQvQMj" type="811" open="1"/>
+          <listitem id="upLUaJ1ad8R5d" type="811" open="1"/>
+          <listitem id="uq2fRXIq2U36r" type="811" open="1"/>
+          <listitem id="uheDabN2qfkiM" type="811" open="1"/>
+          <listitem id="ugtu2QlBXFM0y" type="805" label="Online Library Management System" open="0"/>
+          <listitem id="uMCMTVJJUa508" type="812" open="1"/>
+        </listitem>
+      </listitem>
+    </listview>
+    <codegeneration>
+      <codegenerator language="C++"/>
+    </codegeneration>
+  </xmi:Extension>
+</xmi:XMI>

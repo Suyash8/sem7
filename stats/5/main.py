@@ -15,7 +15,7 @@ print(f"Missing Values: {housing.isnull().sum().sum()}\n")
 
 
 # 1. Data Normalization
-numerical_features = ['area', 'bedrooms', 'bathrooms', 'stories', 'parking']
+numerical_features = ['price', 'area', 'bedrooms', 'bathrooms', 'stories', 'parking']
 
 scaler = MinMaxScaler()
 housing_normalized = housing.copy()
@@ -43,36 +43,37 @@ pearson_r = np.corrcoef(y_test, y_pred)[0, 1]
 r2 = r2_score(y_test, y_pred)
 rmse = np.sqrt(mean_squared_error(y_test, y_pred))
 
-# Normalized RMSE (relative to price span)
-price_min, price_max = y.min(), y.max()
-rmse_normalized = rmse / (price_max - price_min)
+# Inverse transform for original INR reference
+price_min = housing['price'].min()
+price_max = housing['price'].max()
+rmse_inr = rmse * (price_max - price_min)
 
-print(f"Intercept (Base Price) : INR {model.intercept_:,.2f}")
+print(f"Intercept (Base Price) : {model.intercept_:.4f}")
 print(f"Pearson r              : {pearson_r:.4f}")
 print(f"R-squared (R2 Score)   : {r2:.4f} ({r2 * 100:.2f}% of variance explained)")
-print(f"RMSE (Original Scale)  : INR {rmse:,.2f}")
-print(f"RMSE (Normalized Scale): {rmse_normalized:.4f}\n")
+print(f"RMSE (Normalized Scale): {rmse:.4f}")
+print(f"RMSE (Original Scale)  : INR {rmse_inr:,.2f} (~INR {rmse_inr/1e5:.2f} Lakhs)\n")
 
 # Correlation Graph: Actual (y) vs Predicted (y_hat)
 plt.figure(figsize=(8, 6))
-plt.scatter(y_test / 1e6, y_pred / 1e6, color='steelblue', alpha=0.75, edgecolors='black', linewidths=0.5, label='Data Points')
+plt.scatter(y_test, y_pred, color='steelblue', alpha=0.75, edgecolors='black', linewidths=0.5, label='Data Points')
 
 # Best fit line (correlation line)
-m, b = np.polyfit(y_test / 1e6, y_pred / 1e6, 1)
-x_line = np.linspace(y_test.min() / 1e6, y_test.max() / 1e6, 100)
+m, b = np.polyfit(y_test, y_pred, 1)
+x_line = np.linspace(y_test.min(), y_test.max(), 100)
 plt.plot(x_line, m * x_line + b, color='darkred', linewidth=1.8, label=f'Best Fit Line (r = {pearson_r:.3f})')
 
 # Perfect fit reference line
-min_val = min(y_test.min(), y_pred.min()) / 1e6
-max_val = max(y_test.max(), y_pred.max()) / 1e6
+min_val = min(y_test.min(), y_pred.min())
+max_val = max(y_test.max(), y_pred.max())
 plt.plot([min_val, max_val], [min_val, max_val], color='gray', linestyle='--', linewidth=1.2, label=r'Perfect Fit ($y = \hat{y}$)')
 
 plt.title(r'Correlation Graph: Actual ($y$) vs Predicted ($\hat{y}$)', fontsize=13)
-plt.xlabel(r'Actual Price $y$ (in Millions INR)', fontsize=11)
-plt.ylabel(r'Predicted Price $\hat{y}$ (in Millions INR)', fontsize=11)
+plt.xlabel(r'Actual Price $y$ (Normalized [0, 1])', fontsize=11)
+plt.ylabel(r'Predicted Price $\hat{y}$ (Normalized [0, 1])', fontsize=11)
 plt.legend()
 plt.grid(True, linestyle=':', alpha=0.6)
-plt.annotate(f'Pearson $r = {pearson_r:.4f}$\n$R^2 = {r2:.4f}$\nRMSE = INR {rmse/1e6:.2f}M', 
+plt.annotate(f'Pearson $r = {pearson_r:.4f}$\n$R^2 = {r2:.4f}$\nRMSE = {rmse:.4f}', 
              xy=(0.05, 0.78), xycoords='axes fraction',
              bbox=dict(boxstyle='round,pad=0.4', facecolor='white', edgecolor='gray', alpha=0.9))
 plt.tight_layout()
