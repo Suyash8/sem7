@@ -6,17 +6,19 @@ Repository containing lab assignments, practical experiments, and projects for S
 
 ```text
 .
-├── nlp/              # Natural Language Processing labs & experiments
-│   ├── lab1.py       # Rule-based spam detection with weightages
-│   ├── lab2.py       # Sentiment analysis with negation and catalyst lookback
-│   ├── lab3.py       # Paragraph-level sentiment analysis
-│   ├── lab4.py       # Text preprocessing and sentiment scoring with NLTK
-│   ├── lab5.py       # Vocabulary creation, document vector & sentence-term matrix
-│   ├── lab6.py       # Top-down parsing and tree structure generation using CFG
-│   ├── 1.py          # Rule-based product comment sentiment classification
-│   ├── 4.py          # Paragraph preprocessing and lexicon-based analysis
-│   ├── 5.py          # Vector space modeling CLI entrypoint (wrapper for lab5.py)
-│   └── 6.py          # Top-down parsing CLI entrypoint (wrapper for lab6.py)
+├── nlp/              # Natural Language Processing labs & experiments (see nlp/README.md)
+│   ├── README.md     # NLP Lab Record Table of Contents (Assignments 01–08B)
+│   ├── 1.py          # Assignment 01: Rule-based spam detection with weightages
+│   ├── 2.py          # Assignment 02: Sentence sentiment analysis with negation & catalyst lookback
+│   ├── 3.py          # Assignment 03: Paragraph-level sentiment analysis
+│   ├── 4.py          # Assignment 04: Text preprocessing & VADER sentiment scoring with NLTK
+│   ├── 5.py          # Assignment 05: Vocabulary creation, document vector & document-term matrix
+│   ├── 6.py          # Assignment 06: Top-down parsing & parse tree generation using CFG
+│   ├── 7a.py         # Assignment 07A: Extended CFG top-down parse tree (given sentence)
+│   ├── 8a.py         # Assignment 08A: Extended CFG top-down parse trees (3 user sentences)
+│   ├── 7b.py         # Assignment 07B: Extended CFG bottom-up parse tree (given sentence)
+│   ├── 8b.py         # Assignment 08B: Extended CFG bottom-up parse trees (3 user sentences)
+│   └── lab1.py–lab6.py  # Mirrors of Assignments 01–06
 ├── softengg/         # Software Engineering models & UML diagrams
 │   ├── emp_uml.xmi   # Employee management system UML model (XMI)
 │   └── lab1.xmi      # Software engineering lab practical 1 UML model
